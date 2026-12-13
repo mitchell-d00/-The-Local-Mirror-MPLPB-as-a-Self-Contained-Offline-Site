@@ -1,5 +1,7 @@
 # MPLPB Local Web
 
+**[Open the live browser site](https://mitchell-d00.github.io/-The-Local-Mirror-MPLPB-as-a-Self-Contained-Offline-Site/)**
+
 A bounded, portable knowledge corpus that is an actual website — plain HTML files
 in a directory, connected by relative links, starting at `index.html`. Open it in
 a browser and it works. Point a crawler at it and it indexes. No server, no
@@ -129,5 +131,5 @@ That test has not been run.
 
 ## License
 
-Add one before publishing. MIT or CC BY 4.0 both fit a specification plus
-reference tooling.
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
+
