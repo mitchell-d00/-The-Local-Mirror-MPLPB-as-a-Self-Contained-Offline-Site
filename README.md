@@ -1,5 +1,21 @@
 # MPLPB Local Web
 
+## Start here and how this tool fits
+
+**Use this for:** Package a collection as an offline website. Read and search a portable HTML collection.
+
+**Start here:** [Open the browser site](https://mitchell-d00.github.io/-The-Local-Mirror-MPLPB-as-a-Self-Contained-Offline-Site/). Example: Open the example collection, then search for relative-link rules.
+
+**Requires:** A browser for the HTML collection; Python standard-library tools for crawl, search and validation.
+
+**Relationship to Combined MPLPB:** An earlier independently runnable implementation is preserved in Combined under parts/local-mirror/. The current upstream repository and retained copy have separate revisions.
+
+[Combined MPLPB](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) · [This tool in Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/the-local-mirror-mplpb-as-a-self-contained-offline-site/) · [Choose a tool by task](https://nabu-observation-index.games-inc-5395.chatgpt.site/tools/)
+
+Choose this entry with its own prerequisites, version and evidence. Catalog links
+do not make every feature a dependency of Combined or transfer test results
+between products.
+
 **[Open the live browser site](https://mitchell-d00.github.io/-The-Local-Mirror-MPLPB-as-a-Self-Contained-Offline-Site/)**
 
 A bounded, portable knowledge corpus that is an actual website — plain HTML files
